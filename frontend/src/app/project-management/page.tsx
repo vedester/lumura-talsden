@@ -173,12 +173,12 @@ export default function ProjectManagementPage() {
               </ul>
 
               <Link
-                href="/contact"
-                className="mt-10 inline-flex items-center gap-3 border border-[#252525] px-6 py-4 text-sm font-medium transition-colors hover:bg-[#252525] hover:text-white"
-              >
-                Start a Conversation
-                <ArrowRight size={18} />
-              </Link>
+              href="/contact"
+              className="mt-10 inline-flex items-center gap-3 border border-[#252525] px-6 py-4 text-sm font-medium text-[#252525] transition-colors hover:bg-[#252525] hover:!text-white"
+            >
+              Start a Conversation
+              <ArrowRight size={18} />
+            </Link>
             </div>
           </div>
         </section>
