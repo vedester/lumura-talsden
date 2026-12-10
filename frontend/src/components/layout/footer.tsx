@@ -1,7 +1,13 @@
 
 
 import Link from "next/link";
-import { ArrowUpRight, Share2 } from "lucide-react";
+
+import { ArrowUpRight } from "lucide-react";
+import {
+  FaInstagram,
+  FaFacebook,
+  FaLinkedin,
+} from "react-icons/fa";
 
 const services = [
   { label: "Interior Design", href: "/interior-design" },
@@ -86,27 +92,35 @@ export default function Footer() {
 
           <div className="mt-6 flex items-center gap-4">
             <a
-                href="#"
-                aria-label="Instagram"
-                className="text-white/55 transition-colors hover:text-[#b08d57]"
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className="text-white/55 transition-colors hover:text-[#b08d57]"
             >
-                <Share2 size={18} />
+              <FaInstagram size={20} />
             </a>
+
             <a
-                href="#"
-                aria-label="Facebook"
-                className="text-white/55 transition-colors hover:text-[#b08d57]"
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="text-white/55 transition-colors hover:text-[#b08d57]"
             >
-                <Share2 size={18} />
+              <FaFacebook size={20} />
             </a>
+
             <a
-                href="#"
-                aria-label="LinkedIn"
-                className="text-white/55 transition-colors hover:text-[#b08d57]"
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="text-white/55 transition-colors hover:text-[#b08d57]"
             >
-                <Share2 size={18} />
+              <FaLinkedin size={20} />
             </a>
-            </div>
+          </div>
           </div>
         </div>
 
